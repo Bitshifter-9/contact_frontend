@@ -1,0 +1,7 @@
+
+.App { max-width: 600px; margin: 20px auto; padding: 20px; font-family: Arial; text-align: center; }
+form { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
+input { padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; }
+button { padding: 12px; background: #007bff; color: white; border: none; border-radius: 6px; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; padding: 15px; margin: 8px 0; background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; }
